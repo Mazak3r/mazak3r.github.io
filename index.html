@@ -218,14 +218,16 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         
         <!-- Project 1: Minitron -->
-        <a href="https://github.com/Mazak3r/Minitron" target="_blank" rel="noopener noreferrer" class="group flex flex-col bg-brand-light rounded-2xl border border-gray-200 overflow-hidden hover:shadow-2xl hover:border-brand-orange/30 transition-all duration-300">
-          <div class="h-40 bg-brand-dark relative overflow-hidden flex items-center justify-center p-6">
-            <div class="absolute inset-0 opacity-20 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-orange via-brand-dark to-brand-dark"></div>
-            <h3 class="text-3xl font-display font-bold text-white relative z-10 group-hover:scale-105 transition-transform">Minitron</h3>
-          </div>
+        <div class="group flex flex-col bg-brand-light rounded-2xl border border-gray-200 overflow-hidden hover:shadow-2xl hover:border-brand-orange/30 transition-all duration-300">
+          <a href="https://github.com/Mazak3r/Minitron" target="_blank" rel="noopener noreferrer" class="block">
+            <div class="h-40 bg-brand-dark relative overflow-hidden flex items-center justify-center p-6">
+              <div class="absolute inset-0 opacity-20 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-orange via-brand-dark to-brand-dark"></div>
+              <h3 class="text-3xl font-display font-bold text-white relative z-10 group-hover:scale-105 transition-transform">Minitron</h3>
+            </div>
+          </a>
           <div class="p-8 flex flex-col flex-1 space-y-4">
             <p class="text-brand-gray leading-relaxed flex-1 text-sm">
-              High-performance decision engine classifying ONU outages (general vs isolated). Built with a <strong>Laravel</strong> frontend and <strong>FastAPI/Blade</strong> backend. Reduces troubleshooting time by 90% across 30k+ subscribers.
+              High-performance decision engine classifying ONU outages (general vs isolated). Built with a <strong>Laravel</strong> frontend and <strong>FastAPI/Blade</strong> backend. Reduces troubleshooting time by 90% across 30k+ subscribers. Ships as a multi-arch Docker image via an automated GitHub Actions CI/CD pipeline.
             </p>
             <div class="flex flex-wrap gap-2 pt-2">
               <span class="px-2.5 py-1 bg-white border border-gray-200 text-xs font-medium text-brand-dark rounded-full">Laravel</span>
@@ -243,10 +245,13 @@
                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.104 2.926-.32a9.537 9.537 0 004.513-2.143c.83-.79 1.535-1.7 2.09-2.7.28-.49.52-1.002.72-1.53l.18-.49h1.63c.98 0 1.897-.396 2.58-1.093a3.088 3.088 0 00.824-2.17 3.123 3.123 0 00-1.147-2.462"/></svg>
                 Docker Hub
               </a>
+              <a href="https://github.com/Mazak3r/Minitron/actions" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-brand-dark hover:text-brand-orange transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                CI/CD
+              </a>
             </div>
           </div>
-        </a>
-
+        </div>
         <!-- Project 2: Tron -->
         <div class="group flex flex-col bg-brand-light rounded-2xl border border-gray-200 overflow-hidden hover:shadow-2xl hover:border-brand-orange/30 transition-all duration-300">
           <a href="https://github.com/Mazak3r/Tron" target="_blank" rel="noopener noreferrer" class="block">
