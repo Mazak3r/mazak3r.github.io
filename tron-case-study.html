@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="TRON case study by Muslim Mohammed: an AI-powered fibre ISP support agent connecting natural-language conversations to MINITRON network diagnostics and ONU operations.">
+<link rel="icon" type="image/png" sizes="32x32" href="logo.png"><link rel="apple-touch-icon" href="logo.png"><link rel="shortcut icon" href="logo.png">
+<title>TRON — AI Fibre ISP Support Agent | Muslim Mohammed</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{display:['PT Sans','sans-serif'],body:['DM Sans','sans-serif']},colors:{accent:'#FF6B2B','accent-light':'#FF8F5C'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{font-family:'DM Sans',sans-serif}h1,h2,h3,h4{font-family:'PT Sans',sans-serif}
+.nav-link{position:relative;color:#71717a;transition:color .2s}.dark .nav-link{color:#a1a1aa}.nav-link:hover,.nav-link.on{color:#FF6B2B}
+.nav-link:after{content:'';position:absolute;left:0;bottom:-7px;height:2px;width:0;background:#FF6B2B;transition:width .2s}.nav-link:hover:after,.nav-link.on:after{width:100%}
+.tag{border:1px solid #e4e4e7;border-radius:999px;padding:.3rem .7rem;font-size:.72rem;color:#71717a;white-space:nowrap}.dark .tag{border-color:#3f3f46;color:#a1a1aa}
+.kicker{font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#FF6B2B}
+.copy p{line-height:1.85;margin:0 0 1.1rem;color:#52525b}.dark .copy p{color:#a1a1aa}
+.copy h3{font:700 1.45rem 'PT Sans';margin:2.2rem 0 .8rem}.copy li{margin:.55rem 0;line-height:1.75;color:#52525b}.dark .copy li{color:#a1a1aa}
+.surface{border:1px solid #e4e4e7;border-radius:1rem;background:#fff}.dark .surface{border-color:#27272a;background:#18181b}
+.node{border:1px solid #e4e4e7;border-radius:.85rem;background:#fff;padding:1rem;text-align:center}.dark .node{border-color:#3f3f46;background:#18181b}
+.node small{display:block;color:#71717a;margin-top:.25rem;font-size:.72rem}.dark .node small{color:#a1a1aa}
+.arrow{text-align:center;color:#FF6B2B;font-size:1.25rem;line-height:1.5}
+.toc a{display:block;padding:.45rem .65rem;border-radius:.5rem;color:#71717a;font-size:.82rem}.dark .toc a{color:#a1a1aa}.toc a:hover{background:#fff7f2;color:#ea580c}.dark .toc a:hover{background:#27272a;color:#FF8F5C}
+.metric{font:700 2rem 'PT Sans';letter-spacing:-.03em}
+.callout{border-left:3px solid #FF6B2B;background:#fff7f2}.dark .callout{background:#27272a}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body class="bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
+<header class="fixed inset-x-0 top-0 z-50 border-b border-zinc-100/70 bg-white/90 backdrop-blur-md dark:border-zinc-800/70 dark:bg-zinc-950/90">
+<nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6" aria-label="Main navigation">
+<a href="index.html" class="flex items-center gap-2.5 font-display text-xl font-bold tracking-tight" aria-label="Muslim Mohammed home"><img src="logo.png" alt="Muslim Mohammed logo" class="h-10 w-auto max-w-[150px] object-contain"><span><span class="text-zinc-900 dark:text-white">muslim</span><span class="text-accent">.</span></span></a>
+<div class="hidden items-center gap-8 text-sm md:flex"><a class="nav-link" href="index.html">Home</a><a class="nav-link on" href="projects.html">Work</a><a class="nav-link" href="index.html#about">About</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="index.html#contact">Contact</a></div>
+<div class="flex items-center gap-3"><button class="theme-toggle rounded-full border border-zinc-200 p-2 dark:border-zinc-700" aria-label="Toggle dark mode">◐</button><a href="index.html#contact" class="hidden rounded-full bg-accent px-5 py-2 text-sm font-medium text-white transition hover:bg-orange-500 sm:inline-flex">Get in touch →</a><button class="mobile-toggle rounded-full border border-zinc-200 px-3 py-2 text-sm dark:border-zinc-700 md:hidden" aria-label="Open menu">Menu</button></div>
+</nav>
+<div class="mobile-nav hidden border-t border-zinc-100 bg-white px-6 py-4 dark:border-zinc-800 dark:bg-zinc-950 md:hidden"><a class="block py-2 text-sm" href="index.html">Home</a><a class="block py-2 text-sm" href="projects.html">Work</a><a class="block py-2 text-sm" href="index.html#about">About</a><a class="block py-2 text-sm" href="blog.html">Blog</a><a class="block py-2 text-sm" href="index.html#contact">Contact</a></div>
+</header>
+<main>
+<section class="relative overflow-hidden pt-32 pb-14 md:pt-40 md:pb-20">
+<div class="pointer-events-none absolute inset-0 opacity-40" style="background-image:radial-gradient(#d4d4d8 1px,transparent 1px);background-size:18px 18px;mask-image:linear-gradient(to bottom,black,transparent 78%)"></div>
+<div class="relative mx-auto max-w-6xl px-6">
+<a href="projects.html" class="mb-9 inline-block text-sm text-zinc-500 transition hover:text-accent">← Back to selected work</a>
+<div class="mb-5 flex flex-wrap gap-2"><span class="tag">AI-assisted support</span><span class="tag">ISP operations</span><span class="tag">Python</span><span class="tag">OpenAI</span><span class="tag">Streamlit</span></div>
+<p class="kicker mb-3">Engineering case study</p>
+<h1 class="max-w-5xl text-4xl font-bold leading-[1.05] tracking-tight md:text-6xl lg:text-7xl">TRON<span class="text-accent">.</span><br><span class="text-zinc-500 dark:text-zinc-400">A conversational interface for fibre ISP support.</span></h1>
+<p class="mt-7 max-w-3xl text-lg leading-8 text-zinc-600 dark:text-zinc-400 md:text-xl">An AI-powered support agent that connects natural-language conversations to MINITRON's live network and subscriber capabilities — turning diagnostic reports, traffic checks and supported ONU operations into a guided support workflow.</p>
+<div class="mt-9 flex flex-wrap gap-3"><a href="https://github.com/Mazak3r/Tron" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-orange-500">Explore the repository ↗</a><a href="#architecture" class="inline-flex items-center rounded-full border border-zinc-200 px-6 py-3 text-sm font-semibold transition hover:border-accent hover:text-accent dark:border-zinc-700">View architecture ↓</a></div>
+<div class="mt-12 grid gap-5 border-y border-zinc-200 py-7 dark:border-zinc-800 sm:grid-cols-2 lg:grid-cols-4">
+<div><p class="text-xs uppercase tracking-wider text-zinc-400">Project role</p><p class="mt-2 font-semibold">AI support workflow builder</p></div>
+<div><p class="text-xs uppercase tracking-wider text-zinc-400">Interface</p><p class="mt-2 font-semibold">Streamlit chat application</p></div>
+<div><p class="text-xs uppercase tracking-wider text-zinc-400">Language model</p><p class="mt-2 font-semibold">OpenAI GPT-4o</p></div>
+<div><p class="text-xs uppercase tracking-wider text-zinc-400">Network data layer</p><p class="mt-2 font-semibold">MINITRON API</p></div>
+</div></div></section>
+
+<section class="pb-16"><div class="mx-auto grid max-w-6xl gap-4 px-6 sm:grid-cols-2 lg:grid-cols-4">
+<div class="surface p-5"><p class="metric text-accent">1</p><p class="mt-1 text-sm text-zinc-500">Initial diagnostic report fetched when a subscriber session is initialized</p></div>
+<div class="surface p-5"><p class="metric">60 sec</p><p class="mt-1 text-sm text-zinc-500">Traffic stream used for a focused bandwidth investigation</p></div>
+<div class="surface p-5"><p class="metric">2 sec</p><p class="mt-1 text-sm text-zinc-500">Polling interval for the sidebar's live traffic view</p></div>
+<div class="surface p-5"><p class="metric">4</p><p class="mt-1 text-sm text-zinc-500">Function tools exposed to the model in the inspected Streamlit app</p></div>
+</div><p class="mx-auto mt-3 max-w-6xl px-6 text-xs leading-6 text-zinc-400">These figures describe implementation behaviour visible in the public repository, not measured business outcomes.</p></section>
+
+<section class="pb-20"><div class="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[220px_minmax(0,1fr)]">
+<aside class="hidden lg:block"><div class="sticky top-24"><p class="mb-3 px-2 text-xs font-bold uppercase tracking-[.18em] text-zinc-400">On this page</p><nav class="toc space-y-1">
+<a href="#challenge">01 · The support problem</a><a href="#concept">02 · The product idea</a><a href="#workflow">03 · Customer workflow</a><a href="#tools">04 · Tool calling</a><a href="#traffic">05 · Traffic intelligence</a><a href="#architecture">06 · Architecture</a><a href="#engineering">07 · Engineering decisions</a><a href="#boundaries">08 · TRON + MINITRON</a><a href="#next">09 · Next direction</a>
+</nav></div></aside>
+<article class="copy min-w-0">
+<section id="challenge" class="scroll-mt-28"><p class="kicker mb-3">01 · The support problem</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">Support conversations are natural. Network operations are not.</h2>
+<p>Subscribers describe problems in everyday language: the internet is slow, the Wi-Fi password no longer works, a device cannot connect, or the connection has gone offline. The support engineer then has to translate that complaint into a series of technical checks across subscriber records, network diagnostics, traffic data and router-management tools.</p>
+<p>Even when the relevant information is available, the engineer may need to know which system to query, which operation to run and how to interpret the result. This creates friction between the way a customer explains a problem and the technical workflow required to investigate it.</p>
+<div class="callout my-7 rounded-r-xl p-5"><p class="mb-0 font-medium text-zinc-800 dark:text-zinc-100">The opportunity was to make existing ISP operations easier to access through conversation — without making the AI responsible for inventing network facts.</p></div></section>
+
+<section id="concept" class="mt-16 scroll-mt-28"><p class="kicker mb-3">02 · The product idea</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">Let the AI handle the conversation. Let MINITRON handle the network.</h2>
+<p>TRON is the conversational layer built on top of MINITRON. It starts with a subscriber username, retrieves an initial diagnostic report and makes that context available to the language model. The model can then respond to questions and, when appropriate, request supported operations through function calling.</p>
+<p>MINITRON remains the source of network, account and device information. TRON coordinates access to those capabilities and turns the returned results into a concise explanation that is easier to use in a support interaction.</p>
+<div class="my-8 grid gap-3 sm:grid-cols-3"><div class="surface p-5"><div class="mb-3 text-2xl">💬</div><h3 class="mt-0 text-lg font-bold">Understand</h3><p class="mb-0 text-sm">Interpret the support request in natural language and use the subscriber context.</p></div><div class="surface p-5"><div class="mb-3 text-2xl">⚙</div><h3 class="mt-0 text-lg font-bold">Act</h3><p class="mb-0 text-sm">Call the relevant MINITRON-backed function when an operation is needed.</p></div><div class="surface p-5"><div class="mb-3 text-2xl">✓</div><h3 class="mt-0 text-lg font-bold">Explain</h3><p class="mb-0 text-sm">Present the returned information as a concise support response.</p></div></div></section>
+
+<section id="workflow" class="mt-16 scroll-mt-28"><p class="kicker mb-3">03 · Customer workflow</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">From identity check to an informed support conversation.</h2>
+<p>The inspected Streamlit application has a defined initialization flow. It authenticates the operator using an email one-time password, accepts a subscriber username, retrieves the initial report and then initializes the conversation with the relevant subscriber context and available plan information.</p>
+<div class="surface my-7 p-5 md:p-7"><div class="grid gap-2">
+<div class="node"><strong>1. Email OTP authentication</strong><small>Request and verify a one-time code before entering the application</small></div><div class="arrow">↓</div>
+<div class="node"><strong>2. Subscriber lookup</strong><small>Enter the customer username and normalize it for lookup</small></div><div class="arrow">↓</div>
+<div class="node"><strong>3. Initial MINITRON report</strong><small>Fetch and cache the diagnostic context; determine connection state</small></div><div class="arrow">↓</div>
+<div class="node"><strong>4. Conversation context</strong><small>Provide the report, connection state, plan catalogue and support rules to GPT-4o</small></div><div class="arrow">↓</div>
+<div class="node"><strong>5. Guided support</strong><small>Answer questions, request supported actions and explain returned results</small></div></div>
+<p class="mb-0 mt-4 text-xs leading-6 text-zinc-400">The OTP flow is imported from a separate <code>otp_system</code> module. Its implementation is not included in the repository's visible root file listing, so this case study describes only the integration shown in <code>tron_app.py</code>.</p></div>
+<p>The initial report is cached for up to an hour by the Streamlit data cache. The application also provides a refresh-report function so the conversation can retrieve updated information rather than relying indefinitely on the initial snapshot.</p></section>
+
+<section id="tools" class="mt-16 scroll-mt-28"><p class="kicker mb-3">04 · Function calling</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">The model can request operations, not just generate text.</h2>
+<p>TRON uses the OpenAI Chat Completions API with GPT-4o, streaming enabled and automatic tool selection. The app defines four function tools. When the model requests one, the application executes the corresponding Python function, adds the tool result to the conversation and asks the model to formulate the response.</p>
+<div class="overflow-x-auto"><table class="w-full min-w-[540px] border-collapse text-left text-sm"><thead><tr class="border-b border-zinc-200 text-xs uppercase tracking-wider text-zinc-400 dark:border-zinc-800"><th class="py-3 pr-4">Tool</th><th class="py-3 pr-4">Operation</th><th class="py-3">Why it matters</th></tr></thead><tbody class="divide-y divide-zinc-100 dark:divide-zinc-800">
+<tr><td class="py-3 pr-4 font-mono font-semibold">refresh_report</td><td class="py-3 pr-4">Fetch a fresh diagnostic report</td><td class="py-3">Refreshes the subscriber's network context</td></tr>
+<tr><td class="py-3 pr-4 font-mono font-semibold">scan_devices</td><td class="py-3 pr-4">List devices connected to the customer router</td><td class="py-3">Helps investigate local connectivity complaints</td></tr>
+<tr><td class="py-3 pr-4 font-mono font-semibold">get_wifi_details</td><td class="py-3 pr-4">Retrieve the current SSID and Wi-Fi password</td><td class="py-3 pr-4">Supports Wi-Fi configuration enquiries</td></tr>
+<tr><td class="py-3 pr-4 font-mono font-semibold">change_wifi</td><td class="py-3 pr-4">Change the SSID, password or both</td><td class="py-3">Allows a supported router configuration action</td></tr>
+</tbody></table></div>
+<p class="mt-5">The tool execution layer maps each model-requested function to a specific application function. The result is formatted and returned to the model as a tool message. This is the bridge between a conversational request and an actual operation against the MINITRON API.</p>
+<div class="callout my-7 rounded-r-xl p-5"><p class="mb-0 font-medium text-zinc-900 dark:text-zinc-100">The language model chooses when a supported tool is relevant. The Python integration performs the operation and returns the result. This separation keeps the operational action in application code rather than treating generated text as an action.</p></div>
+<p>Some capabilities are handled through dedicated UI logic rather than the four model tools. For example, traffic-related messages trigger the traffic-stream workflow directly, while the sidebar exposes a separate live-monitoring control.</p></section>
+
+<section id="traffic" class="mt-16 scroll-mt-28"><p class="kicker mb-3">05 · Traffic intelligence</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">A slow-speed complaint becomes a measurable investigation.</h2>
+<p>TRON includes two traffic views backed by MINITRON. The first retrieves a 60-second stream of traffic samples. The application calculates average and peak download, average upload and usage relative to the subscriber's plan speed, then displays the samples in a report.</p>
+<p>The second view is a live sidebar monitor. It polls the traffic endpoint every two seconds for up to 60 seconds and updates download and upload metrics alongside plan-speed utilization.</p>
+<div class="my-7 grid gap-3 sm:grid-cols-2"><div class="surface p-5"><p class="kicker mb-2">60-second report</p><h3 class="mt-0 text-xl font-bold">A window into usage</h3><p class="mb-0 text-sm">Aggregates the sample set into average and maximum values, then compares average download against the plan speed.</p></div><div class="surface p-5"><p class="kicker mb-2">Live sidebar</p><h3 class="mt-0 text-xl font-bold">Current traffic view</h3><p class="mb-0 text-sm">Refreshes download and upload readings on a two-second polling interval during the monitoring window.</p></div></div>
+<p>This helps support staff move beyond a vague “slow internet” complaint and examine actual traffic at the subscriber connection. It does not, by itself, prove the cause of poor user experience; it provides evidence for the next troubleshooting step.</p></section>
+
+<section id="architecture" class="mt-16 scroll-mt-28"><p class="kicker mb-3">06 · Architecture</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">A small orchestration layer between the conversation and the NMS.</h2>
+<p>The repository separates the Streamlit application, reusable lookup wrappers and the HTTP client that communicates with MINITRON. That keeps UI behaviour, callable operations and transport details in distinct modules.</p>
+<div class="surface my-7 p-5 md:p-7">
+<div class="node border-accent/50"><strong>Support operator</strong><small>Email OTP · subscriber username · natural-language questions</small></div><div class="arrow">↓</div>
+<div class="node"><strong>Streamlit application · tron_app.py</strong><small>Chat UI · session state · subscriber context · traffic displays</small></div><div class="arrow">↕ <small class="block text-xs text-zinc-400">OpenAI Chat Completions · streamed response · tool calls</small></div>
+<div class="node border-accent/50"><strong>OpenAI GPT-4o</strong><small>Natural-language interpretation · automatic function selection</small></div><div class="arrow">↕</div>
+<div class="node"><strong>Function execution + lookup wrappers</strong><small>minitron_lookup.py · initial report · scan · Wi-Fi · traffic</small></div><div class="arrow">↓</div>
+<div class="node"><strong>MINITRON HTTP API client</strong><small>minitron_client.py · token-authenticated HTTP requests</small></div><div class="arrow">↕</div>
+<div class="node border-accent/50"><strong>MINITRON NMS</strong><small>Diagnostic reports · account context · traffic · ONU operations</small></div>
+<p class="mb-0 mt-4 text-xs leading-6 text-zinc-400">Conceptual view reconstructed from the public source. Secrets and environment-specific endpoints are intentionally omitted.</p></div>
+<h3>Three code responsibilities</h3>
+<ul class="list-disc pl-5">
+<li><strong><code>tron_app.py</code></strong> owns the Streamlit experience, session state, OTP integration, chat history, OpenAI calls, function dispatch and traffic displays.</li>
+<li><strong><code>minitron_lookup.py</code></strong> exposes reusable Python functions such as <code>initial_report()</code>, <code>onu_scan()</code>, <code>onu_wifi()</code>, <code>onu_change_wifi()</code>, <code>onu_traffic()</code> and <code>onu_traffic_stream()</code>.</li>
+<li><strong><code>minitron_client.py</code></strong> handles HTTP communication with the MINITRON service and token-based API authentication.</li>
+</ul></section>
+
+<section id="engineering" class="mt-16 scroll-mt-28"><p class="kicker mb-3">07 · Engineering decisions</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">The important work is in the integration.</h2>
+<div class="space-y-6">
+<div><h3 class="mt-0 text-xl font-bold">Preload context instead of repeatedly starting from zero</h3><p>On subscriber initialization, TRON retrieves one initial report and places the report, connection state and plan catalogue into the system context. The app caches the report and offers an explicit refresh operation.</p></div>
+<div><h3 class="mt-0 text-xl font-bold">Stream the model response</h3><p>The app streams GPT-4o output into the chat interface. It also collects streamed tool-call fragments, reconstructs the function name and arguments, executes the requested operation and sends the result back for a final response.</p></div>
+<div><h3 class="mt-0 text-xl font-bold">Keep operational functions reusable</h3><p>The lookup module wraps the MINITRON client in importable functions. This avoids embedding every HTTP detail directly into the Streamlit UI and gives the project a cleaner integration boundary.</p></div>
+<div><h3 class="mt-0 text-xl font-bold">Use subscriber state to gate router actions</h3><p>The application checks the initialized connection state before allowing device scans and Wi-Fi operations. Its support instructions also direct offline or LOS cases toward physical checks before router-level actions.</p></div>
+<div><h3 class="mt-0 text-xl font-bold">Make traffic a first-class support workflow</h3><p>Rather than only describing speed issues in chat, TRON can collect traffic samples and render calculated metrics against the subscriber's plan speed.</p></div>
+</div></section>
+
+<section id="boundaries" class="mt-16 scroll-mt-28"><p class="kicker mb-3">08 · TRON + MINITRON</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">Two systems. Two different responsibilities.</h2>
+<div class="my-7 grid gap-4 md:grid-cols-2"><div class="surface p-6"><p class="kicker mb-2">MINITRON</p><h3 class="mt-0 text-2xl font-bold">Network intelligence</h3><ul class="list-disc pl-5 text-sm"><li>Collects subscriber and network information.</li><li>Runs deterministic diagnostic logic.</li><li>Exposes traffic and supported ONU operations.</li><li>Acts as the operational data source.</li></ul><a class="mt-3 inline-block text-sm font-semibold text-accent" href="case-study.html">Read the MINITRON case study →</a></div><div class="surface p-6"><p class="kicker mb-2">TRON</p><h3 class="mt-0 text-2xl font-bold">Conversational support</h3><ul class="list-disc pl-5 text-sm"><li>Accepts natural-language support questions.</li><li>Provides subscriber context to GPT-4o.</li><li>Routes supported requests through function calling.</li><li>Explains returned results in conversational language.</li></ul></div></div>
+<p>That boundary is central to the design. TRON does not replace MINITRON's diagnostic engine. It makes MINITRON's capabilities easier to access and use through a conversational interface.</p></section>
+
+<section id="next" class="mt-16 scroll-mt-28"><p class="kicker mb-3">09 · Next direction</p><h2 class="mb-5 text-3xl font-bold md:text-4xl">From an AI support interface to a broader automation layer.</h2>
+<p>The current repository demonstrates the Streamlit support interface and its MINITRON integration. The architecture suggests a wider direction: bringing the same verified operations into other support channels and workflows, while keeping network facts and actions grounded in the underlying NMS.</p>
+<p>Future iterations could deepen workflow controls, improve tool-level observability, add clearer confirmation and audit steps for configuration changes, and expand the range of supported support actions. Any additional channel or integration should reuse the same defined operational functions rather than duplicate network logic.</p>
+<div class="callout my-7 rounded-r-xl p-5"><p class="mb-0 font-medium text-zinc-900 dark:text-zinc-100">The goal is not to make an AI guess what is happening on a fibre network. It is to let people ask better questions of systems that already know.</p></div></section>
+
+<section class="mt-16 border-t border-zinc-200 pt-10 dark:border-zinc-800"><p class="kicker mb-3">Built with</p><div class="mb-7 flex flex-wrap gap-2"><span class="tag">Python 3.10+</span><span class="tag">Streamlit</span><span class="tag">OpenAI API</span><span class="tag">GPT-4o</span><span class="tag">Function calling</span><span class="tag">HTTP / REST</span><span class="tag">MINITRON API</span><span class="tag">JSON</span><span class="tag">Shell scripts</span></div>
+<div class="flex flex-col gap-4 rounded-2xl bg-zinc-50 p-6 dark:bg-zinc-900 sm:flex-row sm:items-center sm:justify-between"><div><h3 class="mt-0 text-2xl font-bold">Explore the implementation</h3><p class="mb-0 text-sm">Read the application, lookup wrappers, API client and setup scripts on GitHub.</p></div><a href="https://github.com/Mazak3r/Tron" target="_blank" rel="noreferrer" class="inline-flex shrink-0 items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-orange-500">View TRON on GitHub ↗</a></div>
+</section>
+</article></div></section>
+<section class="bg-zinc-50 py-16 dark:bg-zinc-900/40"><div class="mx-auto max-w-6xl px-6"><p class="kicker mb-3">Related project</p><h2 class="mb-3 text-3xl font-bold md:text-4xl">Built on MINITRON.</h2><p class="mb-6 max-w-xl text-sm leading-7 text-zinc-500 dark:text-zinc-400">TRON provides the conversational support layer; MINITRON provides the network diagnostics and operations underneath it.</p><a href="case-study.html" class="font-semibold text-accent">Explore the MINITRON case study →</a></div></section>
+</main>
+<footer class="border-t border-zinc-100 py-8 dark:border-zinc-900"><div class="mx-auto flex max-w-6xl flex-col gap-4 px-6 text-sm text-zinc-400 sm:flex-row sm:items-center sm:justify-between"><p>© <span data-year></span> Muslim Mohammed. All rights reserved.</p><div class="flex flex-wrap gap-5"><a class="hover:text-accent" href="https://github.com/Mazak3r" target="_blank" rel="noreferrer">GitHub</a><a class="hover:text-accent" href="https://www.linkedin.com/in/mazak3r/" target="_blank" rel="noreferrer">LinkedIn</a><a class="hover:text-accent" href="https://x.com/Mazacarrr" target="_blank" rel="noreferrer">X</a><a class="hover:text-accent" href="https://substack.com/@mazakar" target="_blank" rel="noreferrer">Substack</a><a class="hover:text-accent" href="https://hub.docker.com/u/mazakar" target="_blank" rel="noreferrer">Docker Hub</a></div></div></footer>
+<script>
+const root=document.documentElement;const saved=localStorage.getItem('folio-theme');if(saved==='dark'||(!saved&&matchMedia('(prefers-color-scheme: dark)').matches))root.classList.add('dark');
+document.querySelector('.theme-toggle')?.addEventListener('click',()=>{root.classList.toggle('dark');localStorage.setItem('folio-theme',root.classList.contains('dark')?'dark':'light')});
+document.querySelector('.mobile-toggle')?.addEventListener('click',()=>document.querySelector('.mobile-nav').classList.toggle('hidden'));
+document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());
+</script></body></html>
